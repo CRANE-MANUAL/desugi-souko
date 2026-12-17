@@ -1,0 +1,11 @@
+name = "desugi-souko"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+# Optional D1 database for the ranking API.
+# Create it with:  npx wrangler d1 create desugi-souko-db
+# Then uncomment below and run: npx wrangler d1 execute desugi-souko-db --file=schema.sql --remote
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "desugi-souko-db"
+# database_id = "<your-database-id>"
